@@ -1,5 +1,3 @@
-# Introduction
-
 A few notes about Breakout, which was inspired by Little Brick Out on the Apple II.
 
 Most sample code is excessively concise: the developers are trying to illustrate certain points, and don't want to clutter the code with unnecessary details (like pesky error checking). Sometimes developers will release complete games, but they're often a few years out of date, and generally aren't as well commented as code that was intended as an educational tool.
