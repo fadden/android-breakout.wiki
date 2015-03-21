@@ -1,6 +1,6 @@
-A few notes about Breakout, which was inspired by Little Brick Out on the Apple II.
+I've written a few notes about Android Breakout, which was inspired by Little Brick Out on the Apple II.
 
-Most sample code is excessively concise: the developers are trying to illustrate certain points, and don't want to clutter the code with unnecessary details (like pesky error checking). Sometimes developers will release complete games, but they're often a few years out of date, and generally aren't as well commented as code that was intended as an educational tool.
+In my experience, most sample code is excessively concise: the developers are trying to illustrate certain points, and don't want to clutter the code with unnecessary details (like pesky error checking). Sometimes developers will release the source for completed games, but they're often a few years out of date, and generally aren't as well commented as code that was intended as an educational tool.
 
 I tried to hit a middle ground with Breakout. It's a complete game, with animation and sound and persistent high scores, but it's also a very simple game. There's not much to it beyond moving a paddle and making bricks vanish, but you can switch away from the game, change the device settings, and switch back to see "Game Over" in a different language. This was about making an app that did all of the Android stuff correctly, and describing what was done in detailed comments in every component.
 
@@ -14,7 +14,7 @@ The code is extensively commented. A few notes about how things work can be foun
 If you want to dive into the code, the most interesting files are probably:
 
 * [BreakoutActivity](https://github.com/fadden/android-breakout/blob/master/src/com/faddensoft/breakout/BreakoutActivity.java) - the main Activity for the app ("start here")
-* [GameSurfaceRenderer.java](https://github.com/fadden/android-breakout/blob/master/src/com/faddensoft/breakout/GameSurfaceRenderer.java) - main game loop, in onDrawFrame()
+* [GameSurfaceRenderer.java](https://github.com/fadden/android-breakout/blob/master/src/com/faddensoft/breakout/GameSurfaceRenderer.java) - main game loop, in `onDrawFrame()`
 * [GameState.java](https://github.com/fadden/android-breakout/blob/master/src/com/faddensoft/breakout/GameState.java) - most of the actual game code is here
 
 Since games are often ported to different platforms, it's useful to separate the game logic from the app wrapper. The interaction between GameState code and the Android app framework is minimal.
@@ -36,8 +36,8 @@ I have no intention of turning this into an Arkanoid-level game. However, there 
 
 Some sites I found helpful.
 
-* Learn OpenGL ES for Android - good place to start for Android and GL.
-* Collision Detection and Response - neat page with interactive collision detection demos.
-* Learning Modern 3D Graphics Programming - written for desktop GL, but explains a lot of general concepts.
-* Open GL ES 2.0 Reference - official site.
+* [Learn OpenGL ES for Android](http://www.learnopengles.com/android-lesson-one-getting-started/) - good place to start for Android and GL.
+* [Collision Detection and Response](http://www.metanetsoftware.com/technique/tutorialA.html) - neat page with interactive collision detection demos.
+* [Learning Modern 3D Graphics Programming](http://arcsynthesis.org/gltut/index.html) - written for desktop GL, but explains a lot of general concepts.
+* [Open GL ES 2.0 Reference](http://www.khronos.org/opengles/sdk/docs/man/) - official site.
 
