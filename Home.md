@@ -10,8 +10,8 @@ I tried to hit a middle ground with Breakout. It's a complete game, with animati
 
 The code is extensively commented. A few notes about how things work can be found elsewhere in this wiki:
 
-* AndroidApp - notes on the app, e.g. the two-column setup menu and how high scores are saved.
-* GameDetails - notes on the game itself, e.g. how collision detection was implemented.
+* [AndroidApp](AndroidApp) - notes on the app, e.g. the two-column setup menu and how high scores are saved.
+* [GameDetails](GameDetails) - notes on the game itself, e.g. how collision detection was implemented.
 
 If you want to dive into the code, the most interesting files are probably:
 
