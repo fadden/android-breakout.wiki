@@ -1,5 +1,3 @@
-# AndroidApp
-
 The game uses two Activities, one for setup, one for the game itself. The former is the published entry point, and handles configuration with standard View widgets. The latter has a single full-screen GLSurfaceView for game play.
 
 ## BreakoutActivity
