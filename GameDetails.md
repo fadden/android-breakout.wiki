@@ -1,5 +1,3 @@
-# Game Details
-
 A few notes about the "game" portion of the app.
 
 
