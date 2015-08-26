@@ -31,6 +31,9 @@ I have no intention of turning this into an Arkanoid-level game. However, there 
 * Save game state to persistent storage, so you can resume your game even if the app is killed in the background.
 * Filter touch input to improve paddle positioning.
 * The game ought to have an on-screen FPS counter, just because.
+* Animation should be driven from [Choreographer](http://developer.android.com/reference/android/view/Choreographer.html),
+  as that's the [proper way](https://source.android.com/devices/graphics/architecture.html#loops)
+  to do a game loop.  However, that was added in API 16, and Breakout is expected to run on nearly anything.
 
 ## Links
 
